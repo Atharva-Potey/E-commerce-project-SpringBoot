@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 <a href="https://trendshift.io/repositories/151" target="_blank"><img src="https://trendshift.io/api/badge/repositories/151" alt="jaygajera17%2FE-commerce-project-springBoot | Trendshift" style="width: 250px; height: 55px;" width="250" height="55"/></a>
 
 ## New Version ( what's new)
@@ -111,3 +112,7 @@ The following guides illustrate how to use some features concretely:
 
 [youtube-shield]:https://img.shields.io/youtube/views/c6WWdINWSlI?style=social
 [youtube-url]:  https://youtu.be/c6WWdINWSlI
+=======
+# E-commerce-project-SpringBoot
+>>>>>>> b42345612ba97d93552a68c5701fbe3ff2bceb72
+"# E-commerce-project-SpringBoot" 
